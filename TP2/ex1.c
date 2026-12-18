@@ -3,7 +3,7 @@
 int main() {
     float poids;
     float taille;
-    int age;
+    char age;
 
     printf("Entrez votre poids (en kg) : ");
     scanf("%f", &poids);
@@ -29,10 +29,10 @@ int main() {
 
     if (c > seuil) {
         printf("Vous etes en surpoids\n");
-        printf("Votre coefficient de poids est de %f\n", c);
+        printf("Votre coefficient de poids est de %.2f\n", c);
     } else {
         printf("Vous etes en bonne sante\n");
-        printf("Votre coefficient de poids est de %f\n", c);
+        printf("Votre coefficient de poids est de %.2f\n", c);
     }
     return 0;
 }
